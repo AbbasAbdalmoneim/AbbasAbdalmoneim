@@ -8,7 +8,7 @@ I'm a full-stack developer and UI/UX designer from Egypt, and a Computer & Data 
 
 I work on a product from start to finish: research, sitemap and flows, wireframes and a clickable prototype, then a responsive front-end, a Node.js API and the database behind it.
 
-**Portfolio:** [abbasabdalmoneim.com](https://abbasabdalmoneim.com) · **Email:** [abbasabdalmoneim100@gmail.com](mailto:abbasabdalmoneim100@gmail.com) · **CV:** [Download](https://abbasabdalmoneim.com/Abbas-Abdalmoneim-CV.pdf)
+**Portfolio:** [abbasabdalmoneim.com](https://abbasabdalmoneim.com) · **Email:** [abbasabdalmoneim100@gmail.com](mailto:abbasabdalmoneim100@gmail.com) · **LinkedIn:** [abbasabdalmoneim](https://www.linkedin.com/in/abbasabdalmoneim) · **CV:** [Download](https://abbasabdalmoneim.com/Abbas-Abdalmoneim-CV.pdf)
 
 ---
 
@@ -17,8 +17,9 @@ I work on a product from start to finish: research, sitemap and flows, wireframe
 | Project | What it is | Links |
 | --- | --- | --- |
 | **Sunny Side** | Full website for an all-day breakfast restaurant: poster-style hero, filterable menu, signature-dish page and a table booking form. | [Live](https://recipe-menu-one.vercel.app) · [Case study](https://abbasabdalmoneim.com/projects/sunny-side) · [Code](https://github.com/AbbasAbdalmoneim/Recipe-menu) |
-| **EventX** | Event booking platform with an interactive seat map, payments and QR tickets, plus an admin dashboard with revenue and booking analytics. | [Case study](https://abbasabdalmoneim.com/projects/eventx) · [Code](https://github.com/AbbasAbdalmoneim/miam-final-project) |
-| **Synapse Books** | AI-powered e-learning platform: semantic search across a book library and a reading assistant that answers in Arabic or English. *Team project.* | [Case study](https://abbasabdalmoneim.com/projects/synapse-books) · [Code](https://github.com/Mohamedahmed-Abdelgadir/Synapse-Books_E-learning_Platform) |
+| **EventX** | Event booking platform with an interactive seat map, payments and QR tickets, plus an admin dashboard with revenue and booking analytics. Final project of my MAIM summer training. | [Case study](https://abbasabdalmoneim.com/projects/eventx) · [Code](https://github.com/AbbasAbdalmoneim/miam-final-project) |
+| **Synapse Books** | My graduation project (2026): an AI-powered e-learning platform with semantic search across a book library and a reading assistant that answers in Arabic or English. *Team project.* | [Case study](https://abbasabdalmoneim.com/projects/synapse-books) · [Code](https://github.com/Mohamedahmed-Abdelgadir/Synapse-Books_E-learning_Platform) |
+| **Shoes Republic** | E-commerce UI/UX design in Figma: an 11-screen multi-brand shoe store with product pages, checkout and sign-in, linked into a clickable prototype. | [Case study](https://abbasabdalmoneim.com/projects/shoes-republic) · [Figma](https://www.figma.com/design/fNOAFjijyepfNnL5ZXH2lw/Final-project?node-id=0-1) |
 | **AlphaGaming** | Dark, neon-styled landing page for a video game with features, pricing packs, reviews and a slide-in mobile menu. | [Case study](https://abbasabdalmoneim.com/projects/alphagaming) · [Code](https://github.com/AbbasAbdalmoneim/landing-gaming-page) |
 | **Chatty** | MERN chat app with protected accounts and profile photo upload. Real-time messaging is in progress. | [Case study](https://abbasabdalmoneim.com/projects/chatty) · [Code](https://github.com/AbbasAbdalmoneim/Chat-app) |
 
